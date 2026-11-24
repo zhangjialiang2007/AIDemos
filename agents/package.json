@@ -1,0 +1,26 @@
+{
+  "name": "langchain-agent-demos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "react": "node react-agent.js",
+    "plan": "node plan-and-execute-agent.js",
+    "tool": "node tool-using-agent.js",
+    "rag": "node rag-agent.js",
+    "reflection": "node reflection-agent.js",
+    "memory": "node memory-agent.js",
+    "router": "node router-agent.js",
+    "multi": "node multi-agent.js",
+    "supervisor": "node supervisor-agent.js",
+    "skill": "node skill-library-agent.js",
+    "hitl": "node human-in-the-loop-agent.js"
+  },
+  "dependencies": {
+    "@langchain/classic": "^1.0.62",
+    "@langchain/core": "^1.5.0",
+    "@langchain/langgraph": "^1.7.5",
+    "@langchain/openai": "^1.8.5",
+    "langchain": "^1.6.7",
+    "zod": "^4.6.7"
+  }
+}
