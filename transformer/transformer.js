@@ -103,9 +103,9 @@ class Transformer {
       return loss;
     });
   }
-
-// 训练---todo
-train() {
+}
+// 训练---todo：独立的训练驱动函数，内部使用 await，需声明为 async
+async function train() {
   const params = {
     numLayers: 2,
     dModel: 64,
@@ -136,7 +136,6 @@ train() {
     console.log(`Epoch ${epoch}, Loss: ${await loss.data()}`);
     loss.dispose(); // 手动释放内存
   }
-
 }
 
 export {Transformer}
